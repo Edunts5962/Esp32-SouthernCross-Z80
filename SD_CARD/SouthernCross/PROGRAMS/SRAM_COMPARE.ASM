@@ -1,0 +1,10 @@
+ORG 2100h
+LD A,A5h
+LD (4000h),A
+LD A,5Ah
+LD (8000h),A
+LD A,(4000h)
+LD (2180h),A
+LD A,(8000h)
+LD (2181h),A
+HALT

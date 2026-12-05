@@ -1,0 +1,37 @@
+; Southern Cross Studio - virtual ports, not PCB certified
+ORG 2100h
+DI
+LD SP,3F00h
+LD A,01h
+OUT (44h),A
+LD A,0Ch
+OUT (44h),A
+LD A,06h
+OUT (44h),A
+LD C,0
+FRAME: LD A,80h
+OUT (44h),A
+LD A,C
+RRCA
+RRCA
+RRCA
+RRCA
+AND 0Fh
+ADD A,30h
+OUT (45h),A
+LD A,C
+AND 0Fh
+ADD A,30h
+OUT (45h),A
+CALL PAUSE
+LD A,C
+ADD A,1
+DAA
+LD C,A
+JR FRAME
+PAUSE: LD DE,0B000h
+WAITD: DEC DE
+LD A,D
+OR E
+JR NZ,WAITD
+RET

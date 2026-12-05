@@ -1,0 +1,5 @@
+ORG 2100h
+LD A,7Fh
+ADD A,01h
+LD (2180h),A
+HALT

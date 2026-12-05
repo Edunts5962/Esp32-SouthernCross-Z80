@@ -1,0 +1,16 @@
+WifiPrivate.h
+**/WifiPrivate.h
+.env
+.env.*
+*.log
+*.elf
+*.map
+*.dmp
+*.zip
+__pycache__/
+.pio/
+build/
+.DS_Store
+Thumbs.db
+SD_CARD/SouthernCross/LOGS/
+SD_CARD/SouthernCross/USER/

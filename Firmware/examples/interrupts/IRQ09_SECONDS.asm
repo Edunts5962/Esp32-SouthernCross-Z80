@@ -1,0 +1,67 @@
+; IRQ09_SECONDS
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; AUTO 1 Hz: 00-59 counter; display scan continues.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,ISR
+LD (3110H),HL
+LD A,31H
+LD I,A
+IM 2
+EI
+LOOP:
+    CALL SHOW
+    JP LOOP
+ISR:
+    PUSH AF
+    LD A,(3000H)
+    ADD A,1
+    DAA
+    CP 60H
+    JR C,SAVE
+    XOR A
+SAVE:
+    LD (3000H),A
+    POP AF
+    EI
+    RETI
+SHOW:
+    LD A,(3000H)
+    AND 0FH
+    CALL SEG
+    OUT (84H),A
+    LD A,41H
+    OUT (85H),A
+    CALL PAUSE
+    LD A,(3000H)
+    RRCA
+    RRCA
+    RRCA
+    RRCA
+    AND 0FH
+    CALL SEG
+    OUT (84H),A
+    LD A,42H
+    OUT (85H),A
+    CALL PAUSE
+    RET
+SEG:
+    LD HL,TABLE
+    ADD A,L
+    LD L,A
+    JR NC,SEGOK
+    INC H
+SEGOK:
+    LD A,(HL)
+    RET
+PAUSE:
+    LD B,80
+WAIT:
+    DJNZ WAIT
+    RET
+TABLE:
+    DEFB 3FH,06H,5BH,4FH,66H,6DH,7DH,07H,7FH,6FH

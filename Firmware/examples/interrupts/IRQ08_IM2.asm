@@ -1,0 +1,42 @@
+; IRQ08_IM2
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; Choose 10h, 12h, 14h for three relays.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,HAND1
+LD (3110H),HL
+LD HL,HAND2
+LD (3112H),HL
+LD HL,HAND3
+LD (3114H),HL
+LD A,31H
+LD I,A
+IM 2
+EI
+LOOP:
+    JP LOOP
+HAND1:
+    PUSH AF
+    LD A,01H
+    OUT (81H),A
+    POP AF
+    EI
+    RETI
+HAND2:
+    PUSH AF
+    LD A,02H
+    OUT (81H),A
+    POP AF
+    EI
+    RETI
+HAND3:
+    PUSH AF
+    LD A,04H
+    OUT (81H),A
+    POP AF
+    EI
+    RETI

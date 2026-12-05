@@ -1,0 +1,45 @@
+; IRQ07_IM1
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; Observe 0038h, monitor PUSH HL, then return.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,ISR
+LD (3F5BH),HL
+IM 1
+EI
+LOOP:
+    CALL DISPLAY
+    JP LOOP
+ISR:
+    POP HL
+    PUSH AF
+    LD A,(3000H)
+    INC A
+    LD (3000H),A
+    POP AF
+    EI
+    RETI
+DISPLAY:
+    PUSH AF
+    PUSH HL
+    LD A,(3000H)
+    AND 0FH
+    LD HL,TABLE
+    ADD A,L
+    LD L,A
+    JR NC,SEGOK
+    INC H
+SEGOK:
+    LD A,(HL)
+    OUT (84H),A
+    LD A,41H
+    OUT (85H),A
+    POP HL
+    POP AF
+    RET
+TABLE:
+    DEFB 3FH,06H,5BH,4FH,66H,6DH,7DH,07H,7FH,6FH,77H,7CH,39H,5EH,79H,71H

@@ -1,0 +1,7 @@
+ORG 2100h
+IN A,(86h)
+BIT 5,A
+JR Z,2100h
+AND 0Fh
+OUT (81h),A
+JP 2100h

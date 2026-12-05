@@ -1,0 +1,14 @@
+; Southern Cross Studio - virtual ports, not PCB certified
+ORG 2100h
+XOR A
+OUT (43h),A
+LD HL,COLORS
+LD B,24
+SEND: LD A,(HL)
+OUT (42h),A
+INC HL
+DJNZ SEND
+LD A,01h
+OUT (43h),A
+HALT
+COLORS: DB 0,255,0,128,255,0,255,255,0,255,0,0,255,0,255,0,0,255,0,255,255,255,255,255

@@ -1,0 +1,23 @@
+; BUG01_NO_SAVE
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; Compare A before/after INT; add PUSH/POP AF.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,ISR
+LD (3110H),HL
+LD A,31H
+LD I,A
+IM 2
+EI
+LD A,12H
+LOOP:
+    JP LOOP
+ISR:
+    LD A,01H
+    OUT (81H),A
+    EI
+    RETI

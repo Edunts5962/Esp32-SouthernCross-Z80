@@ -1,0 +1,6 @@
+Historical reference / référence historique
+Electronics Now, May 1994, p.112 (advertisement, Circuit Specialists):
+https://www.worldradiohistory.com/Archive-Radio-Electronics/90s/1994/EN-1994-05.pdf#page=104
+Summary: SC5 kit / SC6 assembled, external intelligent EPROM emulator, 8/16/32 KiB, BIN and Intel HEX, 8748 controller, PC parallel port and configurable fill. The exact firmware and parallel protocol were not available; this delivery includes an offline image preparation utility and a Z80 virtual target test, not a reconstruction of the physical SC5/SC6 electronics.
+SC4 manual: https://www.kitsrus.com/pdf/sc4.pdf
+Craig Jones original repository: https://github.com/crsjones/Southern-Cross-Computer-z80

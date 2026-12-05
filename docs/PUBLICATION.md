@@ -1,0 +1,5 @@
+# Publication / Publishing
+
+FR : préparer un nouveau dépôt sans historique, initialement privé pour vérifier les droits et la compilation. Décompresser le ZIP puis déposer le contenu de son dossier racine. Ne jamais déposer une archive privée ou le fichier `WifiPrivate.h`. Vérifier les fichiers indexés et les métadonnées des commits. Si vous souhaitez utiliser un pseudonyme, configurez le nom Git et l'adresse noreply fournie par GitHub avant le premier commit ; le compte GitHub reste visible. Confirmer la licence du code propre au projet et les droits des ressources avant de rendre le dépôt public.
+
+EN: prepare a new repository without imported history, initially private until rights and compilation are verified. Unzip the package and upload the contents of its root directory. Never upload a private archive or `WifiPrivate.h`. Check tracked files and commit metadata. To use a pseudonym, configure your Git display name and GitHub-provided noreply email before the first commit; the GitHub account remains visible. Confirm the licence of project-specific code and the rights of distributed resources before making the repository public.

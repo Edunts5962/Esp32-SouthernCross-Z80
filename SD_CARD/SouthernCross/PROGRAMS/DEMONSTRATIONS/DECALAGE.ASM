@@ -1,0 +1,5 @@
+ORG 2100h
+IN A,(83h)
+ADD A,A
+OUT (81h),A
+JR 2100h

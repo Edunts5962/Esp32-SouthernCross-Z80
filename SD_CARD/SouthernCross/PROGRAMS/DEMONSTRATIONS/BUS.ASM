@@ -1,0 +1,6 @@
+ORG 2100h
+LD A,A5h
+LD (2180h),A
+OUT (87h),A
+LD A,(2180h)
+HALT

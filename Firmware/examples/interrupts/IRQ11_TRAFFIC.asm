@@ -1,0 +1,33 @@
+; IRQ11_TRAFFIC
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; INT advances red/green/yellow on R1/R2/R3.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,ISR
+LD (3110H),HL
+LD A,31H
+LD I,A
+IM 2
+EI
+LD A,01H
+LD (3000H),A
+OUT (81H),A
+LOOP:
+    JP LOOP
+ISR:
+    PUSH AF
+    LD A,(3000H)
+    RLCA
+    CP 08H
+    JR C,KEEP
+    LD A,01H
+KEEP:
+    LD (3000H),A
+    OUT (81H),A
+    POP AF
+    EI
+    RETI

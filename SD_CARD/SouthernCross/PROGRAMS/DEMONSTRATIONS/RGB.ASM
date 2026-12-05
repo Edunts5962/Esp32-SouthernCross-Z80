@@ -1,0 +1,20 @@
+ORG 2100h
+XOR A
+OUT (43h),A
+OUT (42h),A
+LD A,FFh
+OUT (42h),A
+XOR A
+OUT (42h),A
+LD A,FFh
+OUT (42h),A
+XOR A
+OUT (42h),A
+OUT (42h),A
+OUT (42h),A
+OUT (42h),A
+LD A,FFh
+OUT (42h),A
+LD A,01h
+OUT (43h),A
+HALT

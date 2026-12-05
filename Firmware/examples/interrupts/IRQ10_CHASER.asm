@@ -1,0 +1,31 @@
+; IRQ10_CHASER
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; AUTO 10 Hz; each INT shifts the pattern.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,ISR
+LD (3110H),HL
+LD A,31H
+LD I,A
+IM 2
+EI
+LD A,01H
+LD (3000H),A
+LOOP:
+    LD A,(3000H)
+    OUT (80H),A
+    LD A,01H
+    OUT (82H),A
+    JP LOOP
+ISR:
+    PUSH AF
+    LD A,(3000H)
+    RLCA
+    LD (3000H),A
+    POP AF
+    EI
+    RETI

@@ -1,0 +1,33 @@
+; Southern Cross Studio - virtual ports, not PCB certified
+ORG 2100h
+DI
+WAITKEY: IN A,(86h)
+BIT 5,A
+JR Z,WAITKEY
+AND 07h
+LD C,A
+XOR A
+OUT (43h),A
+LD B,8
+PIXEL: BIT 1,C
+LD A,0
+JR Z,NOG
+LD A,0FFh
+NOG: OUT (42h),A
+BIT 0,C
+LD A,0
+JR Z,NOR
+LD A,0FFh
+NOR: OUT (42h),A
+BIT 2,C
+LD A,0
+JR Z,NOB
+LD A,0FFh
+NOB: OUT (42h),A
+DJNZ PIXEL
+LD A,01h
+OUT (43h),A
+RELEASE: IN A,(86h)
+BIT 5,A
+JR NZ,RELEASE
+JR WAITKEY

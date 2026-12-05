@@ -1,0 +1,33 @@
+; IRQ06_IM0
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; Choose CF or D7: output 01h or 02h.
+ORG 2000H
+DI
+LD SP,3E00H
+XOR A
+LD (3000H),A
+LD (3001H),A
+LD HL,HAND1
+LD (3F51H),HL
+LD HL,HAND2
+LD (3F53H),HL
+IM 0
+EI
+LOOP:
+    JP LOOP
+HAND1:
+    POP HL
+    PUSH AF
+    LD A,01H
+    OUT (81H),A
+    POP AF
+    EI
+    RETI
+HAND2:
+    POP HL
+    PUSH AF
+    LD A,02H
+    OUT (81H),A
+    POP AF
+    EI
+    RETI

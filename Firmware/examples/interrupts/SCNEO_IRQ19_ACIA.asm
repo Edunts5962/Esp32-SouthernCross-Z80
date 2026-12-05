@@ -1,0 +1,30 @@
+; SCNEO_IRQ19_ACIA
+; SCM 1.8 | RAM 2000H | stack 3E00H
+; SCNEO: send serial character; inspect A and RAM 3000h.
+ORG 2000H
+DI
+LD SP,37F0H
+LD HL,ISR
+LD (31FFH),HL
+LD A,31H
+LD I,A
+IM 2
+LD A,03H
+OUT (4EH),A
+LD A,95H
+OUT (4EH),A
+EI
+LOOP:
+    HALT
+    JP LOOP
+ISR:
+    PUSH AF
+    IN A,(4EH)
+    AND 01H
+    JR Z,EXIT
+    IN A,(4FH)
+    LD (3000H),A
+EXIT:
+    POP AF
+    EI
+    RETI

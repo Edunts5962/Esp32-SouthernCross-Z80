@@ -1,0 +1,5 @@
+ORG 2100h
+IN A,(83h)
+CPL
+OUT (81h),A
+JR 2100h

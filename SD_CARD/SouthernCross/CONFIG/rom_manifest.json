@@ -1,0 +1,174 @@
+{
+  "default": "ROM/SC_18.bin",
+  "active": "ROM/MONITOR.bin",
+  "source_archive_sha256": "b8570fee697f09b954236d79150c6319e6a753861c9a1b81a37cc787503b73b4",
+  "images": [
+    {
+      "file": "ROM/SC_121.bin",
+      "version": "1.21",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "7296819be93e90af2045b5282495541316f9fa20b290158f5cd76a1e12eb5a1d",
+      "crc32": "070B5527",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitor121/SCMV1_21.HEX",
+      "source_bin": null,
+      "bin_matches_hex": false
+    },
+    {
+      "file": "ROM/SC_14.bin",
+      "version": "1.4",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "776deb8b2da6eda05e8e46a6677752e73e77334d02d0b8d735239d6a4f291cf3",
+      "crc32": "F0218AAF",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV14/SCMV14.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV14/SCMV14.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/SC_15.bin",
+      "version": "1.5",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "37626b49f7f10656c9c5c43566cca671a69783064861b690688627ea80a2ebe1",
+      "crc32": "243FAFAF",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV15/SCMV15.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV15/SCMV15.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/SC_16.bin",
+      "version": "1.6",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "823fbd6d26f1e9f0a33abaa79e7017ba92d2a58f7b7229ffbb50a4577f4d15c6",
+      "crc32": "FA1EF14B",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV16/SCMV16-SC.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV16/SCMV16-SC.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/SC_17.bin",
+      "version": "1.7",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "5fd176d0a8742b3762cf017347b438c965c796506886c5e9dec11abe7e64c316",
+      "crc32": "D17FEB39",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-SC/SCMV17-SC.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-SC/SCM17-SC.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/SC_18.bin",
+      "version": "1.8",
+      "profile": "SC 74C923",
+      "boot_candidate": true,
+      "sha256": "9e6ef63e13b9e6eb4c7a309e3aeb8ba18be428f0ea6dc9af8d7ae2f1bb486e84",
+      "crc32": "0B193ABA",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-SC/SCM18-SC.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-SC/SCM18-SC.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/SC_17_SS.bin",
+      "version": "1.7",
+      "profile": "SC software scan",
+      "boot_candidate": false,
+      "sha256": "89360e1586d81b3df95da777ec1b3195906b62ceec44a738dcf8f5c4dde11a85",
+      "crc32": "999CD4E3",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-SC-SS/SCMV17-SC-SS.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-SC-SS/SCMV17-SC-SS.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/TEC_17.bin",
+      "version": "1.7",
+      "profile": "TEC 74C923",
+      "boot_candidate": false,
+      "sha256": "821b1bf12548b03ce23eeaac748c46bc200839d8025d8de69b70ad291a158b47",
+      "crc32": "3FA9E5F0",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-TEC/SCMV17-TEC.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-TEC/SCMV17-TEC.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/TEC_17_SS.bin",
+      "version": "1.7",
+      "profile": "TEC software scan",
+      "boot_candidate": false,
+      "sha256": "21677335e2e3414932f479028e4e9707648101625f723d8f7a96fb0b81ca2f49",
+      "crc32": "4D12B59E",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-TEC-SS/SCMV17-TEC-SS.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV17/SCM17-TEC-SS/SCM17-TEC-SS.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/SC_18_SS.bin",
+      "version": "1.8",
+      "profile": "SC software scan",
+      "boot_candidate": false,
+      "sha256": "f9f157d2c4d18f6cb1429e10ead987d986e1fa9826a08b900e585c7eb5f7742c",
+      "crc32": "8AD72ADC",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-SC-SS/SCM18-SC-SS.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-SC-SS/SC18-SC-SS.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/TEC_18.bin",
+      "version": "1.8",
+      "profile": "TEC-1F 74C923",
+      "boot_candidate": false,
+      "sha256": "84e67943c3f39be3b5d8aced6fd7f7bf5b02fb40906743a675ac14e951fc973b",
+      "crc32": "B6D7C191",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-TEC-1F/SCM18-TEC-1F.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-TEC-1F/SCM18-TEC-1F.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/TEC_18_SS.bin",
+      "version": "1.8",
+      "profile": "TEC-1F software scan",
+      "boot_candidate": false,
+      "sha256": "c724bf214054de4a2c0a1bb61526edc89abea48bda5dffbfdcd16219a1ae3139",
+      "crc32": "268E6B19",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-TEC-1F-SS/SCM18-TEC-1F-SS.hex",
+      "source_bin": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCMonitorV18/SCM18-TEC-1F-SS/SCM18-TEC-1F-SS.bin",
+      "bin_matches_hex": true
+    },
+    {
+      "file": "ROM/ALTERNATIVES/SCNEO_10.bin",
+      "version": "1.0",
+      "profile": "SCNEO ACIA",
+      "boot_candidate": false,
+      "sha256": "dcc91d9f1c099b71f1c7daa086f6afe68b59a3555455add2df2ad350044f27ca",
+      "crc32": "4795AF8C",
+      "bytes": 8192,
+      "source_hex": "SouthernCross_ROMs/SouthernCrossSBC_Monitor/SCNEO/SCNEO10.hex",
+      "source_bin": null,
+      "bin_matches_hex": false
+    }
+  ],
+  "scbug": {
+    "source": "PROGRAMS/HEX/SCBUGV10.hex",
+    "min_address": "1000",
+    "max_address": "1360",
+    "bootable": false
+  },
+  "source_only": [
+    "SCMonitorV181_Beta",
+    "SCMonitorV18_ACIA"
+  ],
+  "note": "Integrity of supplied files checked; historical authenticity not independently proven. Boot candidates match the original keyboard hardware family, execution untested."
+}

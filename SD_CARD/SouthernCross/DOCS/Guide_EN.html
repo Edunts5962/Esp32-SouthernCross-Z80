@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Southern Cross Z80 Studio</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:950px;margin:40px auto;padding:0 24px;color:#172e42;background:#f6fafc}h1,h2{color:#075b77}pre{background:#16334b;color:white;padding:18px;border-radius:8px;overflow:auto}code{font-family:monospace}a{color:#087494}</style><body><h1>Southern Cross Z80 Studio — ESP32-S3</h1>
+<p>Français · <a href="Guide_EN.html">English HTML guide</a> · <a href="Guide_FR.html">Guide HTML français</a></p>
+<p>A standalone emulator of the Southern Cross Z80, designed by Craig Jones in 1992–1993 and introduced in Silicon Chip in August 1993. The Z80, ROM, RAM and peripherals are emulated on the ESP32-S3; the browser is a synchronised local control interface, not an external emulator. Developed with AI assistance alongside human design, integration and hardware testing.</p>
+<h2>Features</h2>
+<ul>
+<li>Hexadecimal keypad, six seven-segment displays, four historical board styles, context-sensitive and general touchscreen menus.</li>
+<li>SCM 1.21, 1.4, 1.5, 1.6, 1.7, 1.8, 1.8-ACIA and SCNEO 1.0 monitor choices; ROM selection and comparison.</li>
+<li>Original SCBUG serial monitor, native commands and guided exercises.</li>
+<li>ASM editor, assembler, disassembler, debugger, software single-stepping, breakpoints, registers, flags and memory.</li>
+<li>Academy, built-in examples, SD explorer and ASM/BIN/HEX import/export where supported.</li>
+<li>LED matrix, relays, DS1216B RTC, DS1213B backup, 6850 ACIA and advanced peripheral models (APU, memory, LCD, RGB, bus, cartridge, CF, EPROM). Some models are experimental, not electrically certified.</li>
+<li>English/French language selection from TFT or web interface, with saved preference.</li>
+</ul>
+<h2>Installation</h2>
+<ol>
+<li>Target ES3C28P ESP32-S3 board, 2.8-inch 320 × 240 ILI9341, FT5x06 touch, PSRAM, microSD and ES8311 audio. Verify wiring and flash/PSRAM options for your board.</li>
+<li>Install Arduino IDE 2.x, Arduino ESP32 core 3.3.10 (reference) and LovyanGFX. Select ESP32S3 Dev Module or the exact board definition. Enable the correct PSRAM type and choose a partition with sufficient application space. See the HTML guide.</li>
+<li>Open <code>Firmware/SouthernCross/SouthernCross.ino</code>, compile and upload. Follow touchscreen calibration if prompted.</li>
+<li>Copy <code>SD_CARD/SouthernCross</code> to the root of a FAT32 microSD card. Alternatively run <code>python tools/install_sd.py E:/</code> with your own drive letter. Existing files are preserved unless <code>--overwrite</code> is supplied. A clean SD card is recommended.</li>
+<li>Optional Wi-Fi: run <code>python tools/prepare_wifi.py</code>, then edit <code>Firmware/SouthernCross/WifiPrivate.h</code> locally with your SSID and password. This file is ignored by Git. Recompile and read the IP from settings/diagnostics or the USB serial monitor. The local web interface has no authentication; use a trusted LAN only, never Internet port forwarding.</li>
+</ol>
+<h2>Operation</h2>
+<ul>
+<li>Home: select a board style and ROM. Keypad and displays operate on both interfaces.</li>
+<li>Programming: choose an example or open an ASM file, edit, assemble and select Run or Debug. Assembly loads RAM. STOP, Step and Step over control execution; return to entry does not reassemble.</li>
+<li>Terminal: open the original serial monitor, use H for help or the guided command exercises. The keyboard can be hidden.</li>
+<li>Extensions: select a profile and peripheral; explicitly load the demonstration, then run or debug. Loading may replace RAM contents.</li>
+<li>Academy: choose and start a lesson; leaving may restore RAM and restart the monitor.</li>
+<li>SD: browse folders, open ASM, load BIN/HEX or save; respect the active profile RAM address range.</li>
+</ul>
+<h2>Layout</h2>
+<p><code>Firmware/SouthernCross/</code>: sketch and sources; <code>Firmware/examples/</code>: examples; <code>SD_CARD/</code>: SD payload; <code>tools/</code>: installation and EPROM; <code>Firmware/tests/</code>: host tests; <code>LICENSES/</code>: licence notices.</p>
+<h2>Historical heritage, attribution and licensing</h2>
+<p>The original Southern Cross Z80 was developed by Craig RS Jones for Kitsrus in 1992–1993, building on the TEC-1 designed by John Hardy and Ken Stone in 1983. The Southern Cross was presented by Peter Crowcroft and Craig Jones in Silicon Chip (August 1993); a follow-up article in December 1993 described the LED matrix and relay expansions. This independent ESP32-S3 project aims to preserve that computing heritage and make it accessible for education. It is not an official product or an endorsement by the original authors.</p>
+<p>Historical reference: <a href="https://github.com/crsjones/Southern-Cross-Computer-z80">Craig Jones’s original repository</a>, <a href="https://www.siliconchip.com.au/Issue/1993/August/The%2BSouthern%2BCross%2BComputer">August 1993 article</a> and <a href="https://www.siliconchip.com.au/Static/SC%20Projects">Silicon Chip project index</a>. The historical ROM names and PCB revision identifiers are retained for attribution and compatibility.</p>
+<p>The original repository declares the MIT licence (Copyright (c) 2021 Craig RS Jones). For materials actually covered by that licence, use, copying, modification and redistribution are permitted provided the copyright and permission notices are retained in all copies or substantial portions. The full original notice is included in <a href="../ROM/LICENSES/SouthernCross-MIT.txt">SouthernCross-MIT.txt</a> and in the SD ROM tree. The same conditions apply when distributing firmware containing those ROMs.</p>
+<p>The monitor ROMs are included in this package; no separate download is required for the supplied monitor choices. The upstream MIT licence does not automatically cover every third-party contribution, alternative ROM or resource obtained elsewhere. Any resource whose provenance or permission is uncertain must be checked with its rights holder before public redistribution.</p>
+<p>Historical facts and independently created functional representations are distinguished from third-party photographs, original magazine illustrations, scanned articles and videos. Those materials have separate rights; this project does not claim ownership or permission to redistribute them. Unverified photographs are omitted and replaced by neutral visuals. Historical references are provided as links rather than reproducing the magazine articles.</p>
+<p>The original licences for the Z80 core and other components remain separate. The licence for the project-specific ESP32 code has not yet been confirmed by its rights holder; the upstream MIT licence does not automatically grant rights to that code. See <code>THIRD_PARTY_NOTICES.md</code> and <code>LICENSES/</code> before publishing or redistributing this package.</p>
+<h2>Reference wiring</h2>
+<p>TFT SPI: SCLK 12, MOSI 11, MISO 13, DC 46, CS 10, backlight 45. Touch I2C: SDA 16, SCL 15, INT 17, RESET 18. SD_MMC: CLK 38, CMD 40, D0 39, D1 41, D2 48, D3 47. ES8311 audio: MCLK 4, BCLK 5, LRCK 7, DOUT 8, speaker enable 1.</p>
+<h2>First exercise</h2>
+<p>Open Programming → ASM, choose Addition or enter the following source. Assemble and debug, then step one instruction at a time. After addition A contains 0Ch; after LD (21F0h),A the memory location contains 0Ch.</p>
+<pre><code class="language-asm">ORG 2100h
+LD A,05h
+ADD A,07h
+LD (21F0h),A
+HALT
+</code></pre>
+<h2>Troubleshooting</h2>
+<p>If web does not start, check SSID, Wi-Fi password, local connection and displayed IP. If SD fails, check FAT32, the card and wiring. If the editor holds an old draft, save and explicitly reload the intended source. For display issues, verify the exact module and pins. Unverified historical photographs are replaced by a message or diagram.</p>
+</body></html>
