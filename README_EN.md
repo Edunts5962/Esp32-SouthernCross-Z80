@@ -4,6 +4,25 @@
 
 A standalone emulator of the Southern Cross Z80, designed by Craig Jones in 1992–1993 and introduced in Silicon Chip in August 1993. The Z80, ROM, RAM and peripherals are emulated on the ESP32-S3; the browser is a synchronised local control interface, not an external emulator. Developed with AI assistance alongside human design, integration and hardware testing.
 
+<!-- southern-cross-gallery:start -->
+## Project gallery
+
+Photographs of the ES3C28P board and development captures. Click an image to enlarge it.
+
+[![Hardware and home screen](docs/images/southern-cross/01-hardware.jpg)](docs/images/southern-cross/01-hardware.jpg)<br>**Hardware and home screen**<br>*Real touchscreen photograph*
+
+| | |
+| :---: | :---: |
+| [![Sliding navigation menu](docs/images/southern-cross/02-sliding-menu.jpg)](docs/images/southern-cross/02-sliding-menu.jpg)<br>**Sliding navigation menu**<br>*Real touchscreen photograph* | [![Historical ROM selection](docs/images/southern-cross/03-rom-selection.jpg)](docs/images/southern-cross/03-rom-selection.jpg)<br>**Historical ROM selection**<br>*Real touchscreen photograph* |
+| [![Original SCBUG serial monitor](docs/images/southern-cross/04-serial-monitor.jpg)](docs/images/southern-cross/04-serial-monitor.jpg)<br>**Original SCBUG serial monitor**<br>*Real touchscreen photograph* | [![Z80 debugger](docs/images/southern-cross/05-debugger.jpg)](docs/images/southern-cross/05-debugger.jpg)<br>**Z80 debugger**<br>*Real touchscreen photograph* |
+| [![8 × 8 LED matrix](docs/images/southern-cross/06-led-matrix.jpg)](docs/images/southern-cross/06-led-matrix.jpg)<br>**8 × 8 LED matrix**<br>*Real touchscreen photograph* | [![Relay I/O laboratory](docs/images/southern-cross/07-relay-lab.jpg)](docs/images/southern-cross/07-relay-lab.jpg)<br>**Relay I/O laboratory**<br>*Real touchscreen photograph* |
+| [![Virtual character LCD](docs/images/southern-cross/08-virtual-lcd.jpg)](docs/images/southern-cross/08-virtual-lcd.jpg)<br>**Virtual character LCD**<br>*Real touchscreen photograph* | [![Assembly editor and examples](docs/images/southern-cross/09-assembler.jpg)](docs/images/southern-cross/09-assembler.jpg)<br>**Assembly editor and examples**<br>*Real web interface photograph* |
+| [![Academy — guided lessons](docs/images/southern-cross/10-academy.jpg)](docs/images/southern-cross/10-academy.jpg)<br>**Academy — guided lessons**<br>*Development capture with simulated data* | [![SD file manager](docs/images/southern-cross/11-sd-manager.jpg)](docs/images/southern-cross/11-sd-manager.jpg)<br>**SD file manager**<br>*Development capture with simulated data* |
+| [![DS1216B real-time clock](docs/images/southern-cross/12-rtc.jpg)](docs/images/southern-cross/12-rtc.jpg)<br>**DS1216B real-time clock**<br>*Development capture with simulated data* |  |
+
+The two small historical photographs within the home and navigation screens are masked as a redistribution-rights precaution. Development captures are not hardware test evidence; the SD file manager is illustrated by an earlier development capture. See [third-party notices](THIRD_PARTY_NOTICES.md).
+<!-- southern-cross-gallery:end -->
+
 ## A passion-driven, AI-assisted project
 
 Southern Cross Z80 Studio is an independent retrocomputing project developed with artificial intelligence, guided by an electronics enthusiast with a passion for vintage microprocessor development kits. The human contribution includes defining requirements, choosing features and interfaces, integrating the software, and testing and refining it on real ESP32-S3 hardware. AI assisted with code generation, implementation and troubleshooting. The project combines the original Southern Cross programming experience with modern embedded tools, without claiming authorship of the original computer or its ROMs.
